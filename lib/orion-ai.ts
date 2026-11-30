@@ -1,18 +1,6 @@
 /**
- * ORION Intelligence — Powered by Google Gemma 4 Neural Core & Universal Multilingual Engine
- * 
- * Embodied in the 3D Minecraft Enderman Agri-Scout for:
- * "Field Shift: Adapting Farms with NASA Data" (NASA Space Apps Challenge 2026)
- * 
- * Capabilities:
- * 1. Global Multilingual Translation: Speaks and understands 20+ world languages with automatic script detection.
- * 2. Gemma 4 Agronomic Engine: Deep scientific reasoning across NASA SMAP, ECOSTRESS,
- *    NASA POWER, MODIS, Landsat 9, and GPM.
- * 3. Adaptive Farm Guidance: Calculates irrigation reduction, drought shifts (sorghum, millet, mung bean),
- *    and soil carbon building.
- * 4. Everyday Curiosity & Science: Witty, crisp, brilliant answers to any question from judges or growers.
- * 5. Real-time Arithmetic & Telemetry: Instant calculation of hectare water savings and solar flux.
- * 6. Lip-Sync & Physical Gestures: Perfectly timed mouth phonemes and Enderman 3D voxel gestures.
+ * Client-side assistant engine for ORION: mission FAQ lookup, Wikipedia search,
+ * basic arithmetic, optional Gemini/Gemma API integration, and multilingual translation.
  */
 
 import type { EndermanGesture } from "@/components/EndermanAvatar";
@@ -127,8 +115,8 @@ const CURIOSITY_MAP: Array<{
     gesture: "wave",
   },
   {
-    pattern: /\b(who made you|who created you|developer|who built you|rocky)\b/i,
-    answer: "I was engineered by Rocky for the NASA Space Apps Challenge, powered by Google's Gemma 4 neural core, Three.js 3D voxel rigs, procedural Web Audio, and live NASA Earth Observation telemetry!",
+    pattern: /\b(who made you|who created you|developer|who built you|aryan)\b/i,
+    answer: "I was built by Aryan for the NASA Space Apps Challenge, combining Three.js 3D rendering with Three.js 3D voxel rigs, procedural Web Audio, and live NASA Earth Observation telemetry!",
     gesture: "salute",
   },
   {
